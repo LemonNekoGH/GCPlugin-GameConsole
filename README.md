@@ -1,4 +1,8 @@
 # GCPlugin-GameConsole
+
+> [!WARNING]
+> 这个项目从 2026-12-10 开始已归档。试试 [GameCreator 官方插件商城](https://www.gamecreator.com.cn/plug/)里的控制台与调试插件吧！
+
 GameCreator 游戏内控制台插件
 
 通过使用此插件，你可以很快的构建出一个游戏内控制台，你可以自定义各种游戏内指令，可以方便自己在游戏内 `debug` ，也能供玩家使用。
