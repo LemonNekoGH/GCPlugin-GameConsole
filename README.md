@@ -1,7 +1,7 @@
 # GCPlugin-GameConsole
 
 > [!WARNING]
-> 这个项目从 2026-12-10 开始已归档。试试 [GameCreator 官方插件商城](https://www.gamecreator.com.cn/plug/)里的控制台与调试插件吧！
+> 这个项目从 2026-12-10 开始已归档。试试 GameCreator 插件商城里的 [GC控制台](https://www.gamecreator.com.cn/plug/det/2393) 吧！
 
 GameCreator 游戏内控制台插件
 
